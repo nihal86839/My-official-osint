@@ -1,0 +1,13 @@
+# Phone OSINT Tool - Requirements
+# ================================
+# Install with: pip install -r requirements.txt
+
+# Core dependency - Phone number parsing and validation
+phonenumbers>=8.13.0
+
+# HTTP requests for API calls (optional but recommended)
+requests>=2.28.0
+
+# Timezone support (Python 3.9+ has built-in zoneinfo)
+# For older Python versions, uncomment:
+# backports.zoneinfo>=0.2.1;python_version<"3.9"
